@@ -13,5 +13,8 @@ Vele functies hangen vast aan een evenement, denk daarbij aan roosters, ticket v
 3. Vul de titel van het evenement e nde start en einddatum in en klik op "Toevoegen":
 <img width="516" height="440" alt="image" src="https://github.com/user-attachments/assets/235fa072-16a7-4084-ab5d-c8465dde2340" />
 
-
 4. Het evenement is nu aangemaakt. 
+
+# Ticket Types
+
+tes test
